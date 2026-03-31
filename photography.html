@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photography — Sujan Pokharel</title>
+  <meta name="description" content="Photography portfolio of Sujan Pokharel — capturing landscapes, architecture, and street life in Nepal and beyond." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body class="page-photography">
+
+  <!-- ===== Navigation ===== -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Sujan<span>.</span></a>
+      <button class="hamburger" aria-label="Toggle menu" id="hamburger">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#education">Education</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#publications">Publications</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li class="nav-photo"><a href="photography.html" class="active">📷 Photography</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== Photo Hero ===== -->
+  <header class="photo-hero">
+    <div class="fade-in">
+      <div style="font-size:3.5rem;margin-bottom:1rem;">📷</div>
+      <h1>Through My Lens</h1>
+      <p>
+        Capturing the beauty of Nepal — from the misty Himalayas to the vibrant streets of
+        Kathmandu Valley — one frame at a time.
+      </p>
+    </div>
+  </header>
+
+  <!-- ===== Gallery ===== -->
+  <div class="photo-section">
+
+    <!-- Filter Buttons -->
+    <div class="photo-filters fade-in">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="landscape">🏔️ Landscape</button>
+      <button class="filter-btn" data-filter="architecture">🏛️ Architecture</button>
+      <button class="filter-btn" data-filter="street">🚶 Street</button>
+      <button class="filter-btn" data-filter="nature">🌿 Nature</button>
+      <button class="filter-btn" data-filter="culture">🪔 Culture</button>
+    </div>
+
+    <!-- Masonry Gallery -->
+    <div class="photo-gallery" id="photoGallery">
+
+      <!-- Landscape photos -->
+      <div class="photo-item visible" data-category="landscape" data-caption="Himalayan Sunrise — Nagarkot">
+        <div class="photo-placeholder" style="--aspect:0.75;--bg-color:#0c4a6e;">
+          <span>🏔️</span>
+          <div class="photo-placeholder-label">Himalayan Sunrise</div>
+        </div>
+        <div class="photo-overlay"><span>Himalayan Sunrise — Nagarkot</span></div>
+      </div>
+
+      <div class="photo-item visible" data-category="landscape" data-caption="Sunset over Phewa Lake, Pokhara">
+        <div class="photo-placeholder" style="--aspect:1.3;--bg-color:#7c3aed;">
+          <span>🌅</span>
+          <div class="photo-placeholder-label">Phewa Lake Sunset</div>
+        </div>
+        <div class="photo-overlay"><span>Sunset over Phewa Lake, Pokhara</span></div>
+      </div>
+
+      <div class="photo-item visible" data-category="nature" data-caption="Rhododendron Trail, Langtang">
+        <div class="photo-placeholder" style="--aspect:1;--bg-color:#14532d;">
+          <span>🌸</span>
+          <div class="photo-placeholder-label">Rhododendron Trail</div>
+        </div>
+        <div class="photo-overlay"><span>Rhododendron Trail, Langtang</span></div>
+      </div>
+
+      <!-- Architecture photos -->
+      <div class="photo-item visible" data-category="architecture" data-caption="Nyatapola Temple, Bhaktapur">
+        <div class="photo-placeholder" style="--aspect:0.8;--bg-color:#7f1d1d;">
+          <span>🛕</span>
+          <div class="photo-placeholder-label">Nyatapola Temple</div>
+        </div>
+        <div class="photo-overlay"><span>Nyatapola Temple, Bhaktapur</span></div>
+      </div>
+
+      <div class="photo-item visible" data-category="architecture" data-caption="Boudhanath Stupa at Dusk">
+        <div class="photo-placeholder" style="--aspect:1.2;--bg-color:#78350f;">
+          <span>☸️</span>
+          <div class="photo-placeholder-label">Boudhanath Stupa</div>
+        </div>
+        <div class="photo-overlay"><span>Boudhanath Stupa at Dusk</span></div>
+      </div>
+
+      <!-- Street photos -->
+      <div class="photo-item visible" data-category="street" data-caption="Morning Market, Asan, Kathmandu">
+        <div class="photo-placeholder" style="--aspect:0.9;--bg-color:#1e3a5f;">
+          <span>🛍️</span>
+          <div class="photo-placeholder-label">Morning Market, Asan</div>
+        </div>
+        <div class="photo-overlay"><span>Morning Market, Asan, Kathmandu</span></div>
+      </div>
+
+      <div class="photo-item visible" data-category="street" data-caption="Monsoon Streets, Thamel">
+        <div class="photo-placeholder" style="--aspect:1.4;--bg-color:#1e293b;">
+          <span>🌧️</span>
+          <div class="photo-placeholder-label">Monsoon Streets, Thamel</div>
+        </div>
+        <div class="photo-overlay"><span>Monsoon Streets, Thamel</span></div>
+      </div>
+
+      <!-- Culture photos -->
+      <div class="photo-item visible" data-category="culture" data-caption="Indra Jatra Festival, Kathmandu">
+        <div class="photo-placeholder" style="--aspect:1;--bg-color:#4c1d95;">
+          <span>🪔</span>
+          <div class="photo-placeholder-label">Indra Jatra Festival</div>
+        </div>
+        <div class="photo-overlay"><span>Indra Jatra Festival, Kathmandu</span></div>
+      </div>
+
+      <div class="photo-item visible" data-category="culture" data-caption="Tihar Lights, Bhaktapur">
+        <div class="photo-placeholder" style="--aspect:0.7;--bg-color:#92400e;">
+          <span>✨</span>
+          <div class="photo-placeholder-label">Tihar Lights</div>
+        </div>
+        <div class="photo-overlay"><span>Tihar Lights, Bhaktapur</span></div>
+      </div>
+
+      <div class="photo-item visible" data-category="landscape" data-caption="Rice Terraces, Mustang">
+        <div class="photo-placeholder" style="--aspect:1.1;--bg-color:#064e3b;">
+          <span>🌾</span>
+          <div class="photo-placeholder-label">Rice Terraces, Mustang</div>
+        </div>
+        <div class="photo-overlay"><span>Rice Terraces, Mustang</span></div>
+      </div>
+
+      <div class="photo-item visible" data-category="nature" data-caption="Misty Morning, Chitwan">
+        <div class="photo-placeholder" style="--aspect:0.85;--bg-color:#1a3a2f;">
+          <span>🌫️</span>
+          <div class="photo-placeholder-label">Misty Morning, Chitwan</div>
+        </div>
+        <div class="photo-overlay"><span>Misty Morning, Chitwan</span></div>
+      </div>
+
+      <div class="photo-item visible" data-category="architecture" data-caption="Patan Durbar Square, Golden Hours">
+        <div class="photo-placeholder" style="--aspect:0.65;--bg-color:#451a03;">
+          <span>🏯</span>
+          <div class="photo-placeholder-label">Patan Durbar Square</div>
+        </div>
+        <div class="photo-overlay"><span>Patan Durbar Square, Golden Hours</span></div>
+      </div>
+
+    </div><!-- /.photo-gallery -->
+
+    <!-- About Photography -->
+    <div style="max-width:720px;margin:4rem auto 0;text-align:center;" class="fade-in">
+      <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:1rem;color:var(--text);">
+        About My Photography
+      </h2>
+      <p style="color:var(--text-muted);line-height:1.8;margin-bottom:1.5rem;">
+        Photography is my way of pausing time. Growing up in Bhaktapur — one of Nepal's most
+        culturally rich cities — I developed a deep appreciation for the textures, colors, and
+        stories that surround us every day. From the golden stupas to the misty Himalayan ridges,
+        every frame is a conversation between light and life.
+      </p>
+      <a href="index.html" class="btn btn-white"
+         style="background:var(--primary);color:white;display:inline-flex;">
+        ← Back to Portfolio
+      </a>
+    </div>
+
+  </div><!-- /.photo-section -->
+
+  <!-- ===== Lightbox ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo lightbox">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">✕</button>
+      <img id="lightboxImg" src="" alt="" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>© 2025 <strong>Sujan Pokharel</strong> · Built with ❤️ in Nepal</p>
+    <p style="margin-top:0.4rem;font-size:0.82rem;">
+      <a href="mailto:pokharelusjan01@gmail.com">pokharelusjan01@gmail.com</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
